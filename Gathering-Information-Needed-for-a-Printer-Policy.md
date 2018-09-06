@@ -54,3 +54,9 @@ $ grep DefaultHolePunch /private/etc/cups/ppd/Some_Printer.ppd
 $ grep DefaultFinisher /private/etc/cups/ppd/Some_Printer.ppd
 *DefaultFinisher: False
 ```
+
+# Create Printer Options CSV
+Now that you have the values of the installed components/accessories, you need to combine them all in the following manner:
+`Trays=FiveTrays,HolePunch=False,Finisher=False`
+
+You will use this when you [[Create a Printer Installation Policy]].
