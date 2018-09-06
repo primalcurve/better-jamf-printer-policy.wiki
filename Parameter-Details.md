@@ -1,5 +1,5 @@
 # Mode (Add or Remove)
-This is looking for literally {Add} or {Remove}.
+This is looking for literally `Add` or `Remove`.
 ## Add
 If you are adding a Printer, the following parameters are required:
 1. **Printer Name**
