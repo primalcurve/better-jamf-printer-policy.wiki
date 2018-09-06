@@ -4,7 +4,7 @@ Using your method of choice, get the script into the JPS. Either drag and drop i
 # Configure
 Categorize the script how you like, but the Parameter Labels should be modified so that it's easier to remember which field does what. See below, but feel free to make changes per your particular taste.
 
-![Parameter Labels](https://github.com/primalcurve/better-jamf-printer-policy/images/parameter_labels.png)
+![Parameter Labels](https://raw.githubusercontent.com/primalcurve/better-jamf-printer-policy/master/images/parameter_labels.png)
 
 ### Textualized form:
 ```
