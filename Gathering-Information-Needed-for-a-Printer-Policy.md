@@ -38,12 +38,12 @@ Any printer installed using lpadmin will be installed to:
 
 If you're struggling to find it, you can run this command:
 ```bash
-# Example: Note that not using 2>/dev/null means you see the errors when find encounters places that require admin to view and things that are not pure files (like file descriptors). This is normal.
 $ find / -iname *Some_Printer.ppd* 2>/dev/null
 /Library/Printers/Ricoh/PDEs/Some_Printer.ppd
 /private/etc/cups/ppd/Some_Printer.ppd
 /private/etc/cups/ppd/Some_Printer.ppd.O
 ```
+Note that not using 2>/dev/null means you see the errors when find encounters places that require admin to view and things that are not pure files (like file descriptors). This is normal.
 
 ### Prepend each option with "Default" to get its current setting.
 ```bash
