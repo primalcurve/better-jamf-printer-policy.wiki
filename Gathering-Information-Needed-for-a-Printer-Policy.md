@@ -52,5 +52,5 @@ $ grep DefaultTrays /private/etc/cups/ppd/Some_Printer.ppd
 $ grep DefaultHolePunch /private/etc/cups/ppd/Some_Printer.ppd
 *DefaultHolePunch: False
 $ grep DefaultFinisher /private/etc/cups/ppd/Some_Printer.ppd
-*DefaultXRFinisher: False
+*DefaultFinisher: False
 ```
